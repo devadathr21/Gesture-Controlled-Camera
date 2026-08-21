@@ -19,10 +19,6 @@ Project_Team6/
 ├── yolo-uv/
 │   └── (uv-managed virtual environment and dependencies)
 ├── captured_images/
-├── Project_Report.pdf
-├── Project_Presentation.pdf
-├── api_docs/
-│    ├── Gesture_Controlled_Camera_Team6.html
 └── README.md
 ```
 
