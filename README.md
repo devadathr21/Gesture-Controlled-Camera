@@ -36,15 +36,6 @@ Project_Team6/
 - `captured_images/`  
   Automatically created directory where captured images are saved.
 
-- `Project_Report.pdf`  
-  Project report with all the details.
-
-- `Project_Presentation.pdf`  
-  Project presentation with all the details.
-
-- `api_docs/`  
-  Static HTML documentation generated using `pdoc`.
-
 - `README.md`  
   Project overview and usage instructions.
 
