@@ -60,6 +60,24 @@ Project_Team6/
 The script **must be run from the `yolo-uv` directory** to ensure the correct Python
 environment is used.
 
+To create a **yolo-uv** environment run the code given below in the shell:
+
+```bash 
+wget-qO- https://astral.sh/uv/install.sh | sh 
+source $HOME/.local/bin/env # or restart console
+
+uv–version
+
+mkdir yolo-uv && cd yolo-uv
+
+uv init .
+
+uv venv--system-site-packages
+
+uv pip install "numpy<2" opencv-python-headless
+```
+Then run the code below to run the program.
+
 ```bash
 cd ~/yolo-uv
 
