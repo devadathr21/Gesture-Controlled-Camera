@@ -66,13 +66,13 @@ To create a **yolo-uv** environment run the code given below in the shell:
 wget-qO- https://astral.sh/uv/install.sh | sh 
 source $HOME/.local/bin/env # or restart console
 
-uv–version
+uv --version
 
 mkdir yolo-uv && cd yolo-uv
 
 uv init .
 
-uv venv--system-site-packages
+uv venv --system-site-packages
 
 uv pip install "numpy<2" opencv-python-headless
 ```
