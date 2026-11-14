@@ -10,7 +10,7 @@ is detected.
 ## Project Directory Structure
 
 ```
-Project_Team6/
+Gesture_Controlled_Camera/
 ├── script/
 │   └── Gesture_Controlled_Camera.py
 ├── model/
